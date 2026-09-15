@@ -8,6 +8,8 @@ base {
     archivesName = "${mod_id}-neoforge"
 }
 
+version = "${neo_minecraft_version}-${mod_version}"
+
 java {
     toolchain.languageVersion = JavaLanguageVersion.of(java_version as int)
     withSourcesJar()
@@ -46,7 +48,7 @@ processResources {
             mod_name         : mod_name,
             mod_description  : mod_description,
             mod_license      : mod_license,
-            minecraft_version: minecraft_version,
+            minecraft_version: neo_minecraft_version,
             neo_version      : neo_version
     ]
 
