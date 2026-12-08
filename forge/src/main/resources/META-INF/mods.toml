@@ -1,5 +1,5 @@
 modLoader="javafml"
-loaderVersion="[65,)"
+loaderVersion="[66,)"
 license="${mod_license}"
 
 [[mods]]
@@ -13,13 +13,13 @@ description='''${mod_description}'''
 [[dependencies.${mod_id}]]
 modId="forge"
 mandatory=true
-versionRange="[65,)"
+versionRange="[66,)"
 ordering="NONE"
 side="BOTH"
 
 [[dependencies.${mod_id}]]
 modId="minecraft"
 mandatory=true
-versionRange="[${minecraft_version},26.3)"
+versionRange="[${minecraft_version},26.4)"
 ordering="NONE"
 side="BOTH"
